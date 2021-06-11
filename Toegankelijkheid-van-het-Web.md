@@ -1,4 +1,6 @@
-### In Nederland is het verboden onderscheid te maken tussen gehandicapten en niet-gehandicapten bij het aanbieden van goederen en diensten (inclusief websites). Daarom is digitale toegankelijkheid erg belangrijk en ook verplicht voor (semi-)overheid.
+In Nederland is het verboden onderscheid te maken tussen gehandicapten en niet-gehandicapten bij het aanbieden van goederen en diensten (inclusief websites). Daarom is digitale toegankelijkheid erg belangrijk en ook verplicht voor (semi-)overheid.
+
+![](https://images.squarespace-cdn.com/content/v1/5cc83c019b8fe842a8f2eb72/1568318866007-HMKSD8XZP3UZSS037Z8M/ke17ZwdGBToddI8pDm48kMr7cO87uK4i5FGmPfgnAmJ7gQa3H78H3Y0txjaiv_0fDoOvxcdMmMKkDsyUqMSsMWxHk725yiiHCCLfrh8O1z4YTzHvnKhyp6Da-NYroOW3ZGjoBKy3azqku80C789l0haypLsn6iFkXbd5QrnyzAHzxnA2Pnr_1Ly5Z0Of8AN2PL3ebnl0oVnm1pJVKrE9Rw/VRT-toegankelijkheid-web-V02-webtoegankelijkheid.jpg?format=2500w)
 
 ## Inclusie
 Inclusiviteit verwijst naar de integratie van alle mensen, inclusief kansarme groepen, in de samenleving op basis van gelijke rechten en plichten. Iedereen moet volwaardig kunnen deelnemen aan de samenleving. De belangrijke concepten zijn non-discriminatie, gelijke kansen, participatie, toegankelijkheid en respect voor waardigheid en persoonlijke autonomie.
