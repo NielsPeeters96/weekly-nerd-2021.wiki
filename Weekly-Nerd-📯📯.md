@@ -6,7 +6,7 @@ Daarnaast drie artikelen geschreven die mij interessant leken en een reflectie g
 ## Artikelen 📋
 * CSS 🆚 SCSS
 * Front-end Developer
-* Accessibility
+* Toegankelijkheid van het Web
 
 ## Samenvatting colleges 📙
 * DEPT
