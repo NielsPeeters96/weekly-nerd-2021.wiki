@@ -39,3 +39,6 @@ Wanneer de Sass wordt verwerkt, neemt het de variabelen die we definiëren voor 
 * Debuggen van SCSS is moeilijker als programmeren
 * Grotere CSS-bestanden, aangezien u verschillende SCSS-bestanden met elkaar kunt importeren, is alles ergens anders genest wat voor grotere CSS-bestanden kan worden gebruikt
 * Verlies van voordelen: het gebruik van Sass kan ertoe leiden dat de voordelen van de ingebouwde elementinspecteur van de browser verloren gaan
+
+## Eigen ervaring
+Voor deze minor had ik nog geen ervaring met zowel SCSS en CSS. CSS was wel een taal waar ik van had gehoord maar SCSS niet. Uiteindelijk heb ik CSS toegepast en heb ik SCSS nooit gebruikt en me nooit in verdiept. CSS is ook de taal die ik het leukst vind die ik geleerd heb tijdens de Minor en waar ik me het fijnst in voel en het meest mee kan. In de toekomst wil ik me zeker nog verdiepen in SCSS en mezelf hier verder in ontwikkelen. Ik sta er ambitieus in dat als ik mijn opleiding afgerond heb mezelf programmeren ga aanleren en cursussen ga volgen over Frameworks, back-end developpen en SCSS.
