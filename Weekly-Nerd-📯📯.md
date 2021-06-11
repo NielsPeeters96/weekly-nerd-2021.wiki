@@ -93,3 +93,5 @@ Jammer dat de API maar een aantal requests en responses kon geven dus soms komt 
 
 #### Meesterproef
 Alles wat ik geleerd heb proberen toe te passen. Het viel me nog best zwaar, want ik werkte met Node JS en op een gegeven moment vond ik het niet meer overzichtelijk en ben ik helemaal opnieuw begonnen met alleen HTML, CSS en Javascript. Uiteindelijk ben ik toch terug gegaan naar Node JS en heb ik de twee applicaties samengevoegd. Tijdens de meesterproef had ik het ook druk met een herkansingsvak voor 7 studiepunten op mijn eigen studie. Ik ben tevreden met het eindresultaat maar vond de vorige opdrachten wel fijner omdat ik precies wist hoe en wat ik moest doen. Hier had ik heel veel ideeën maar wist ik niet precies hoe ik dit moest uitwerken. Ik wil Michel en Margriet bedanken voor hun tijd en begeleiding en Nathan voor zijn hulp tijdens dit project.
+
+#### Livelink: https://niels-hipper.netlify.app/ (Nog niet up-to-date)
