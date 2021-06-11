@@ -1,1 +1,1 @@
-Presentatie van Frenna de Wilde, van bedrijf Build in Amsterdam, case study: Mammut Expedition Baikal.
+Presentatie van Frenna de Wilde, van bedrijf Build in Amsterdam
