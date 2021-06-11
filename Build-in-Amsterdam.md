@@ -1,0 +1,6 @@
+Fenna begint met te praten over haar eigen ervaring met inclusie, inclusief de genderverhouding bij loopbaanontwikkeling. Werkgevers zeggen dat ze meer openstaan ​​voor het aannemen van vrouwen vanwege de inclusiviteit van het bedrijf, aangezien het bedrijf de laatste tijd veel inclusiviteitsonderzoek heeft gedaan, waarvan de meeste goed bij haar passen.
+
+Fenna bouwt een “digitale flagshipstore” bij Build in Amsterdam. Ik geloof dat emoties leiden tot verandering, dus creëer een "emotionele klik". Begin met het voorstellen van een strategie bij het maken van een nieuw project. "Ik wil gebruikers informeren over de stand van zaken hoe je om moet gaan met verschillende emoties" De volgende stap is het maken van een wireframe om ideeën op te doen voor interactie met het ontwerp van het project.
+
+Binnen Build in Amsterdam werken ze met de volgende Stacks: Next.js, Contentful en Vercel
+Daarnaast maken ze ook gebruik van verschillende key principles om hoge fps animaties te behouden, dit zijn: Gebruik alleen transform of opacity, vermijd Lay-Out vernieling tegen bottlenecks, animeer door middel van de rafloop methode en stop alle animaties/processen die op dat moment niet te zien zijn.
