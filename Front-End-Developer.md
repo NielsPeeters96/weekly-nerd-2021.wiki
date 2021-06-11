@@ -5,10 +5,10 @@ Front-end ontwikkeling. Een breed begrip is erg belangrijk in de IT. Wat houdt h
 ## Wat is front-end ontwikkeling precies? 
 De frontend is het deel van de website of applicatie dat zichtbaar is voor de gebruiker. De naam zegt het al, het is eigenlijk de voorkant. Het wordt ook wel de gebruikersinterface (UI) of gebruikersinterface genoemd. Als u bijvoorbeeld een applicatie of online winkel heeft waar u producten kunt kopen, is de frontend het gedeelte waar bezoekers het product op de website of applicatie zien. De database/CRM die alle gegevens van producten en klanten bevat, maakt daar dus geen deel van uit.
 
-![](https://media.geeksforgeeks.org/wp-content/cdn-uploads/20201111215809/How-to-Become-a-Front-End-Developer-in-2020.png)
-
 ## Welke persoonlijke eigenschappen heb je nodig voor de functie frontend developer? 
 Als front-end developer is het belangrijk om kwalitatief hoogstaand werk af te leveren en met verschillende mensen te kunnen werken. In deze rol denk je natuurlijk mee met de wensen en behoeften van je klanten en ben je een sparringpartner. Andere belangrijke persoonlijke kwaliteiten voor deze functie zijn analytisch vermogen, creativiteit, accuratesse en communicatieve vaardigheden.
+
+![](https://miro.medium.com/max/730/1*s-qLrorjYYM6OsgBNMimPw.jpeg)
 
 ## Arbeidsperspectief en doorgroeimogelijkheden voor een frontend developer 
 Momenteel zijn de werkgelegenheidsvooruitzichten voor front-end developers erg goed. Op Cooder.nl bieden we meer dan 80 vacatures voor front-end developers. Webontwikkeling is een van de meest populaire en snelst groeiende industrieën ter wereld. Hierdoor staan ​​er steeds meer vacatures online. Elke vacature heeft andere eisen voor bepaalde beroepen, dus het is verstandig om hier rekening mee te houden. Als front-end developer is het mogelijk om door te groeien tot senior webdeveloper of projectleider.
