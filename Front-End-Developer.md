@@ -1,4 +1,4 @@
-## Front-end ontwikkeling. Een breed begrip is erg belangrijk in de IT. Wat houdt het in en wat kun je ermee? In deze blog bestuderen we het vakgebied en de functie zorgvuldig en beantwoorden we al je vragen. Benieuwd naar andere IT-functies? Bekijk dan een van onze andere blogs!
+### Front-end ontwikkeling. Een breed begrip is erg belangrijk in de IT. Wat houdt het in en wat kun je ermee? In deze blog bestuderen we het vakgebied en de functie zorgvuldig en beantwoorden we al je vragen. Benieuwd naar andere IT-functies? Bekijk dan een van onze andere blogs!
 
 ## Wat is front-end ontwikkeling precies? De frontend is het deel van de website of applicatie dat zichtbaar is voor de gebruiker. De naam zegt het al, het is eigenlijk de voorkant. Het wordt ook wel de gebruikersinterface (UI) of gebruikersinterface genoemd. Als u bijvoorbeeld een applicatie of online winkel heeft waar u producten kunt kopen, is de frontend het gedeelte waar bezoekers het product op de website of applicatie zien. De database/CRM die alle gegevens van producten en klanten bevat, maakt daar dus geen deel van uit.
 
