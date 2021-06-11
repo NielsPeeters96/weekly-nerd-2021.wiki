@@ -25,16 +25,71 @@ Voor deze Minor heb ik nooit gewerkt met HTML, CSS, Javascript en alle dingen di
 
 Waar ik het meest trots op ben is dat ik tijdens het vak CSS vastliep om alle animaties te pauzeren en vervolgens weer aan te zetten, waarbij je alleen CSS mocht gebruiken. Uiteindelijk na veel verschillende aanpakken is dit me toch gelukt. Hieronder per vak uitgewerkt wat ik geleerd heb:
 
-#### Web App From Scratch
+#### Web App From Scratch (trots op het resultaat)
+* Verbinden met een API
+* Een solide fetch functie schrijven
+* Data daadwerkelijk op de pagina laten zien
+* Routie
+* Gebruik maken van Modules
+* Filter functie
+* Op basis van het element de daarbij horende elementen laten zien
+* End-points koppelen aan je applicatie
+* Actor / Interaction diagram
 
-#### CSS To The Rescue
+#### Livelink:
+https://nielswafs.netlify.app/index.html
 
-#### Progressive Web App
+#### CSS To The Rescue (trots op het resultaat)
+Werken met alleen maar CSS
+Print-stylesheet maken en ontwerpen
+Shapes maken met CSS
+Animaties en transforms
+Selectoren
+Gradients
+Hover animaties
+Knop toevoegen waardoor alle animaties stilstaan en vervolgens weer beginnen (trotst op tijdens mijn minor)
 
-#### Browser Technology
+#### Livelink: https://nielspeeters96.github.io/css-to-the-rescue-2021/index.html
 
-#### Real-Time Web
+#### Progressive Web App (trots op het resultaat)
+Node JS en Express (beginner niveau)
+Deployen op Heroku
+Gulp gebruiken voor het builden van CSS en JS
+Lighthouse gebruiken in de browser
+Manifest toevoegen
+Serviceworker en pagina's cache
 
-#### Human Centered Design
+#### Livelink: https://pwa-niels.herokuapp.com/
+
+#### Browser Technology (trots op het resultaat)
+Functional, Usable & Pleasurable laag
+Zorgen dat de website het in elke browser doet
+JQuery
+Formvalidatie
+Localstorage
+History.pushState
+
+#### Livelink: https://nerdy-tshirt.herokuapp.com/
+
+#### Real-Time Web (trots op het resultaat)
+SocketIO
+Needle
+Dotenv
+Offline pagina toevoegen
+Delighter Javascript uit het college van Lukas
+
+Jammer dat de API maar een aantal requests en responses kon geven dus soms komt er geen data doorheen
+
+#### Livelink: https://tweetyrtw.herokuapp.com/
+
+#### Human Centered Design (trots op het resultaat)
+Daadwerkelijk testen met de gebruiker
+Door middel van sprints je product aanpassen en feedback verwerken
+Dark Mode
+Kalender maken
+Op basis van de geselecteerde tijd en datum ook doorlinken naar de NS website om een reis te checken
+
+#### Livelink: https://hcd-niels.netlify.app/
 
 #### Meesterproef
+Alles wat ik geleerd heb proberen toe te passen. Het viel me nog best zwaar, want ik werkte met Node JS en op een gegeven moment vond ik het niet meer overzichtelijk en ben ik helemaal opnieuw begonnen met alleen HTML, CSS en Javascript. Uiteindelijk ben ik toch terug gegaan naar Node JS en heb ik de twee applicaties samengevoegd. Tijdens de meesterproef had ik het ook druk met een herkansingsvak voor 7 studiepunten op mijn eigen studie. Ik ben tevreden met het eindresultaat maar vond de vorige opdrachten wel fijner omdat ik precies wist hoe en wat ik moest doen. Hier had ik heel veel ideeën maar wist ik niet precies hoe ik dit moest uitwerken. Ik wil Michel en Margriet bedanken voor hun tijd en begeleiding en Nathan voor zijn hulp tijdens dit project.
