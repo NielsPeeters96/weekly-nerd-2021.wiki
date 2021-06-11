@@ -1,5 +1,7 @@
 In deze Minor leerden we eerst basis-CSS, hoe een webpagina op te maken, hoe te reageren op mediaquery's of flexbox / grid, maar we leerden over de daadwerkelijke implementatie. In de eerste aflevering kwamen we erachter dat het bedrijf SCSS gebruikt. Net als CSS en niet wetend of je CSS of SCSS moet gebruiken, onderzoekt dit artikel de sterke en zwakke punten van CSS en SCSS.
 
+![](https://codersera.com/blog/wp-content/uploads/2020/04/css_vs_scss-300x240.jpg)
+
 ## CSS
 CSS is een stijltaal die wordt gebruikt door front-enders (ontwikkelaars) voor website-ontwikkeling. Het wordt gebruikt om de website aantrekkelijker te maken en het is een van de drie fundamentele sleutels van webontwikkeling, de andere twee zijn: Javascript en HTML.
 
