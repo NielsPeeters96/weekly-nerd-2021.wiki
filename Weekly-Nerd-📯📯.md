@@ -40,54 +40,54 @@ Waar ik het meest trots op ben is dat ik tijdens het vak CSS vastliep om alle an
 https://nielswafs.netlify.app/index.html
 
 #### CSS To The Rescue (trots op het resultaat)
-Werken met alleen maar CSS
-Print-stylesheet maken en ontwerpen
-Shapes maken met CSS
-Animaties en transforms
-Selectoren
-Gradients
-Hover animaties
-Knop toevoegen waardoor alle animaties stilstaan en vervolgens weer beginnen (trotst op tijdens mijn minor)
+* Werken met alleen maar CSS
+* Print-stylesheet maken en ontwerpen
+* Shapes maken met CSS
+* Animaties en transforms
+* Selectoren
+* Gradients
+* Hover animaties
+* Knop toevoegen waardoor alle animaties stilstaan en vervolgens weer beginnen (trotst op tijdens mijn minor)
 
 #### Livelink: https://nielspeeters96.github.io/css-to-the-rescue-2021/index.html
 
 #### Progressive Web App (trots op het resultaat)
-Node JS en Express (beginner niveau)
-Deployen op Heroku
-Gulp gebruiken voor het builden van CSS en JS
-Lighthouse gebruiken in de browser
-Manifest toevoegen
-Serviceworker en pagina's cache
+* Node JS en Express (beginner niveau)
+* Deployen op Heroku
+* Gulp gebruiken voor het builden van CSS en JS
+* Lighthouse gebruiken in de browser
+* Manifest toevoegen
+* Serviceworker en pagina's cache
 
 #### Livelink: https://pwa-niels.herokuapp.com/
 
 #### Browser Technology (trots op het resultaat)
-Functional, Usable & Pleasurable laag
-Zorgen dat de website het in elke browser doet
-JQuery
-Formvalidatie
-Localstorage
-History.pushState
+* Functional, Usable & Pleasurable laag
+* Zorgen dat de website het in elke browser doet
+* JQuery
+* Formvalidatie
+* Localstorage
+* History.pushState
 
 #### Livelink: https://nerdy-tshirt.herokuapp.com/
 
 #### Real-Time Web (trots op het resultaat)
-SocketIO
-Needle
-Dotenv
-Offline pagina toevoegen
-Delighter Javascript uit het college van Lukas
+* SocketIO
+* Needle
+* Dotenv
+* Offline pagina toevoegen
+* Delighter Javascript uit het college van Lukas
 
 Jammer dat de API maar een aantal requests en responses kon geven dus soms komt er geen data doorheen
 
 #### Livelink: https://tweetyrtw.herokuapp.com/
 
 #### Human Centered Design (trots op het resultaat)
-Daadwerkelijk testen met de gebruiker
-Door middel van sprints je product aanpassen en feedback verwerken
-Dark Mode
-Kalender maken
-Op basis van de geselecteerde tijd en datum ook doorlinken naar de NS website om een reis te checken
+* Daadwerkelijk testen met de gebruiker
+* Door middel van sprints je product aanpassen en feedback verwerken
+* Dark Mode
+* Kalender maken
+* Op basis van de geselecteerde tijd en datum ook doorlinken naar de NS website om een reis te checken
 
 #### Livelink: https://hcd-niels.netlify.app/
 
