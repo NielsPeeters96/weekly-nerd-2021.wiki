@@ -31,3 +31,6 @@ Websites moeten tekst lezen, net zoals dit geldt voor HTML-code. Hoewel dat niet
 
 ## Elke verbetering is er één
 Zoals u kunt zien, heeft iedereen toegang tot een toegankelijke website. Niet alleen tijdens website-ontwerp en -ontwikkeling, maar ook in de periode daarna. Laat je niet afschrikken door het aantal gedekte digitale toegankelijkheid. Elke verbetering is er één en zorgt ervoor dat meer bezoekers de website kunnen bezoeken en gebruiken.
+
+## Eigen ervaring
+Bij het vak Human Centered Design (HCD) heb ik voor iemand met een beperking een applicatie gemaakt. Hierbij moest ik rekening houden met verschillende factoren zoals; hoe kan Marijn zijn toetsenbord het best bedienen? Welke toetsen gebruikt hij vaak? Kan hij zijn muis nog goed bedienen? Vervolgens heb ik een concept verzonnen dat hij als toetsenbord eigenlijk in totaal drie knoppen heeft. De hele linkerkant dient als 1 knop, de rechterkant dient als 1 knop en in het midden hetzelfde. Hierdoor als hij een verkeerde knop aanklikt door zijn beperking is het nog steeds goed.
