@@ -1,0 +1,1 @@
+Presentatie van Dave Bitter & Alexander Muntz, van bedrijf Mirabeau, topics: T-shaped devs & SPA's.
