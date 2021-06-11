@@ -4,6 +4,7 @@ In deze Minor leerden we eerst basis-CSS, hoe een webpagina op te maken, hoe te 
 CSS is een stijltaal die wordt gebruikt door front-enders (ontwikkelaars) voor website-ontwikkeling. Het wordt gebruikt om de website aantrekkelijker te maken en het is een van de drie fundamentele sleutels van webontwikkeling, de andere twee zijn: Javascript en HTML.
 
 ### Voorbeeld Code
+In het voorbeeld hieronder is te zien dat je met de selector P de tekst selecteert en deze vervolgens rood maakt.
 ![](https://user-images.githubusercontent.com/78353674/121669433-981aa200-caac-11eb-94e6-55381323ee18.png)
 
 ### Voordelen van CSS
