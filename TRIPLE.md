@@ -7,4 +7,5 @@ WIJ ZIEN, MAKEN EN BEHEREN BEDRIJFSKRITIEKE DIGITALE OPLOSSINGEN.
 
 ## Cultuur
 SPEELSHEID IN ONS DNA
+
 Je weet waarschijnlijk dat het leven niet alleen draait om het harde werk dat we altijd in ons werk steken. Bij Triple vinden we het belangrijk om plezier te hebben en samen te spelen. Sommige van onze beste innovaties zijn begonnen tijdens het uitproberen van nieuwe gadgets of tijdens het spelen van onze favoriete game.
